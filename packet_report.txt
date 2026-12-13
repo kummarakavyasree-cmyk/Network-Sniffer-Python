@@ -1,0 +1,39 @@
+NETWORK SNIFFER REPORT
+
+Packet: 1
+Source IP: 192.168.1.10
+Destination IP: 192.168.1.20
+Protocol: TCP
+
+Packet: 2
+Source IP: 192.168.1.15
+Destination IP: 192.168.1.25
+Protocol: UDP
+
+Packet: 3
+Source IP: 192.168.1.30
+Destination IP: 192.168.1.40
+Protocol: ICMP
+
+Packet: 4
+Source IP: 10.0.0.1
+Destination IP: 10.0.0.2
+Protocol: TCP
+
+Packet: 5
+Source IP: 10.0.0.3
+Destination IP: 10.0.0.4
+Protocol: UDP
+
+Packet: 6
+Source IP: 10.0.0.5
+Destination IP: 10.0.0.6
+Protocol: ICMP
+
+
+===== PROTOCOL SUMMARY =====
+TCP: 2
+UDP: 2
+ICMP: 2
+Other: 0
+Total Packets: 6
